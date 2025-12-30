@@ -1,0 +1,219 @@
+:root {
+    --bg-pink: #fdf2f8;
+    --rose-500: #ec4899;
+    --rose-200: #fbcfe8;
+    --champagne: #f7e7ce;
+    --lavender: #e0e7ff;
+    --text-dark: #312e81;
+    --glass: rgba(255, 255, 255, 0.45);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-dark);
+    overflow: hidden; /* Handled by JS scrolling */
+    background-color: var(--bg-pink);
+}
+
+/* Cinematic Background */
+.gradient-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -2;
+    background: linear-gradient(125deg, #fdf2f8, #fbcfe8, #e0e7ff, #f7e7ce);
+    background-size: 400% 400%;
+    animation: gradientMove 15s ease infinite;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+#particleCanvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Glassmorphism Navigation */
+.glass-nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 1.5rem;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.2);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    z-index: 100;
+}
+
+.nav-logo {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* Page Transitions */
+.page {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 1s cubic-bezier(0.4, 0, 0.2, 1);
+    transform: translateY(20px);
+}
+
+.page.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* Typography & Cards */
+.serif-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    color: #831843;
+}
+
+.main-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 4rem;
+    font-weight: 900;
+    background: linear-gradient(to right, #be185d, #6366f1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin: 1rem 0;
+}
+
+.glass {
+    background: var(--glass);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.05);
+    border-radius: 24px;
+    padding: 2.5rem;
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+}
+
+/* Buttons */
+.btn-primary {
+    background: #be185d;
+    color: white;
+    border: none;
+    padding: 1rem 2.5rem;
+    border-radius: 50px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-top: 1.5rem;
+    box-shadow: 0 4px 15px rgba(190, 24, 93, 0.3);
+}
+
+.btn-primary:hover {
+    transform: scale(1.05);
+}
+
+.btn-secondary {
+    background: transparent;
+    border: 1px solid #be185d;
+    color: #be185d;
+    padding: 0.8rem 2rem;
+    border-radius: 50px;
+    margin-top: 2rem;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* Ghalib Page Styling */
+.urdu {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 1.3rem;
+    color: #1e1b4b;
+    margin-bottom: 0.5rem;
+}
+
+.translation {
+    font-size: 0.95rem;
+    color: #4b5563;
+    margin-bottom: 2rem;
+}
+
+.soft-divider {
+    border: 0;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #be185d, transparent);
+    margin: 1.5rem 0;
+}
+
+/* Gallery Placeholder */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 1.5rem;
+    width: 100%;
+    max-width: 400px;
+}
+
+.photo-frame {
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.placeholder-img {
+    color: #be185d;
+    font-style: italic;
+}
+
+/* Proposal Section */
+.final-question {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: #be185d;
+    margin: 2rem 0;
+}
+
+.soft-note {
+    font-size: 0.8rem;
+    margin-top: 1.5rem;
+    opacity: 0.7;
+}
+
+/* Responsive Adjustments */
+@media (min-width: 768px) {
+    .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+        max-width: 900px;
+    }
+}
