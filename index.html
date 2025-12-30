@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Dani Daniels | From Akshat</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="gradient-bg"></div>
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <span class="nav-logo">Akshat ❤️ Dani Daniels</span>
+    </nav>
+
+    <!-- Main Content Container -->
+    <main id="content-wrapper">
+        
+        <!-- PAGE 1: LANDING -->
+        <section id="landing" class="page active">
+            <div class="hero-content">
+                <h2 class="subtitle">For Your Eyes Only</h2>
+                <h1 class="main-title">Dani Daniels</h1>
+                <p class="tagline">A digital sanctuary built for the girl who redefined my world.</p>
+                <button class="btn-primary" onclick="navigateTo('story')">Enter Our World</button>
+            </div>
+        </section>
+
+        <!-- PAGE 2: STORY -->
+        <section id="story" class="page">
+            <div class="content-card glass">
+                <h2 class="serif-title">The Prelude</h2>
+                <div class="story-text">
+                    <p>It wasn't a single moment, but a collection of quiet ones. The way the light hits your face, the way you speak my name—it all started to weave a story I never knew I wanted to write.</p>
+                    <p>Akshat loves Dani Daniels, not just for the visible beauty, but for the soul that feels like home.</p>
+                </div>
+                <button class="btn-secondary" onclick="navigateTo('feelings')">Continue</button>
+            </div>
+        </section>
+
+        <!-- PAGE 3: FEELINGS -->
+        <section id="feelings" class="page">
+            <div class="content-card glass">
+                <h2 class="serif-title">The Depth of It</h2>
+                <div class="feelings-grid">
+                    <div class="feeling-item">
+                        <h3>Safety</h3>
+                        <p>With you, the noise of the world fades into a comfortable silence.</p>
+                    </div>
+                    <div class="feeling-item">
+                        <h3>Warmth</h3>
+                        <p>Your presence is like the first sun of spring after a long winter.</p>
+                    </div>
+                </div>
+                <button class="btn-secondary" onclick="navigateTo('poetry')">A Little Poetry</button>
+            </div>
+        </section>
+
+        <!-- PAGE 4: POETRY (GHALIB) -->
+        <section id="poetry" class="page">
+            <div class="content-card glass">
+                <h2 class="serif-title">In Ghalib's Words</h2>
+                <div class="ghalib-box">
+                    <p class="urdu">"Ishq ne Ghalib nikamma kar diya,<br>Varna hum bhi aadmi the kaam ke."</p>
+                    <p class="translation">"This love, Dani, has made me useless to the world, otherwise I too was a man of great potential."</p>
+                    <hr class="soft-divider">
+                    <p class="urdu">"Hazaaron khwaishein aisi ke har khwaish pe dam nikle..."</p>
+                    <p class="translation">"A thousand desires like these, each so deep it takes my breath away. You are the heartbeat behind every single one."</p>
+                </div>
+                <button class="btn-secondary" onclick="navigateTo('gallery')">Captured Moments</button>
+            </div>
+        </section>
+
+        <!-- PAGE 5: GALLERY -->
+        <section id="gallery" class="page">
+            <h2 class="serif-title white">A Glimpse of You</h2>
+            <div class="gallery-grid">
+                <div class="photo-frame glass">
+                    <div class="placeholder-img"><span>Your smile belongs here</span></div>
+                </div>
+                <div class="photo-frame glass">
+                    <div class="placeholder-img"><span>My favorite view</span></div>
+                </div>
+                <div class="photo-frame glass">
+                    <div class="placeholder-img"><span>Pure Magic</span></div>
+                </div>
+            </div>
+            <button class="btn-secondary" onclick="navigateTo('proposal')">The Question</button>
+        </section>
+
+        <!-- PAGE 6: PROPOSAL -->
+        <section id="proposal" class="page">
+            <div class="proposal-card glass">
+                <h2 class="serif-title">Dani Daniels,</h2>
+                <p class="proposal-text">I’ve spent a lot of time thinking about what makes life beautiful. The answer always leads back to you. I want to be the one who makes you laugh, the one who listens to your silence, and the one who stands by you through everything.</p>
+                <h1 class="final-question">Will you be my girlfriend?</h1>
+                <div class="button-group">
+                    <button class="btn-primary celebrate" onclick="celebrate()">Yes, I will</button>
+                    <p class="soft-note">Take your time. There is no pressure, only love.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 7: SIGNATURE -->
+        <section id="signature" class="page">
+            <div class="final-fade">
+                <h2 class="serif-title">Forever Yours.</h2>
+                <div class="sig-line"></div>
+                <h1 class="names">Akshat ❤️ Dani Daniels</h1>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
